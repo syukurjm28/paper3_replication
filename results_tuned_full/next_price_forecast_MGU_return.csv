@@ -1,0 +1,4 @@
+horizon_trading_days,last_data_date,target_date_estimate,last_close,forecast,std_across_seeds,change_pct,range_lower (forecast - test RMSE),range_upper (forecast + test RMSE),units,n_layers,look_back,loss
+1,2024-12-30,2024-12-31,9.675,9.677888298034668,0.011336611458309142,0.029853209660646307,,,95,2,20,huber
+3,2024-12-30,2025-01-02,9.675,9.697197723388673,0.014639327176621265,0.22943383347464597,,,37,1,30,huber
+7,2024-12-30,2025-01-08,9.675,9.758184242248536,0.008001915196284747,0.8597854495972612,,,98,1,30,mse

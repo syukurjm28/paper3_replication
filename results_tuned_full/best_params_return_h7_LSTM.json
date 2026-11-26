@@ -1,0 +1,1 @@
+{"units": 158, "dropout": 0.4480456499617466, "lr": 0.0004325207525386532, "look_back": 120, "batch_size": 32, "n_layers": 1, "loss": "huber"}
