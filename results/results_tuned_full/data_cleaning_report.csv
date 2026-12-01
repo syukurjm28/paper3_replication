@@ -1,0 +1,12 @@
+,value
+rows_raw,2909
+bad_dates_dropped,0
+invalid_or_missing_close,0
+duplicate_dates_removed,0
+missing_close_forward_filled,0
+rows_dropped_unfilled,0
+rows_rebased_before_2019-09-19,1627
+split_check_2021-10-13,OK (adjusted)
+suspicious_daily_changes_flagged,0
+calendar_gaps_over_10_days,4
+rows_clean,2909

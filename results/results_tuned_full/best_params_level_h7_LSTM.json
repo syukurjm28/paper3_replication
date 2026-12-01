@@ -1,0 +1,1 @@
+{"units": 114, "dropout": 0.135, "lr": 0.006661, "look_back": 50, "batch_size": 32, "n_layers": 1, "loss": "mse"}

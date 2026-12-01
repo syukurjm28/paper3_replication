@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+tensorflow
+keras
+optuna
+matplotlib
+seaborn
+openpyxl
+joblib
