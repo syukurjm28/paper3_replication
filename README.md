@@ -96,3 +96,17 @@ Outputs depending on the market-regime definition correspond to the IHSG-based (
 
 Superseded and exploratory outputs are clearly labelled.
 
+
+
+Repository Version
+
+Version: v1.0
+
+
+
+Repository commit: c24e421522f3bac896c5ae3c10a7dd236f7fd755
+
+
+
+Date archived: 1 December 2026
+

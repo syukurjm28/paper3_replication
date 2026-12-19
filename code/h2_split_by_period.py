@@ -24,7 +24,7 @@ OUTPUT
   h2_by_period_stock.csv  per-stock ratios (for audit)
   A line formatted for Table 9 is printed at the end.
 
-The script first reproduces the MAIN-SAMPLE H2 (Table 3: 0.9931 / 0.9933 / 0.9916)
+The script first reproduces the MAIN-SAMPLE H2 (Table 3: 0.9950 / 0.9956 / 0.9944)
 and warns if it differs by more than 0.0005; do not use the period results
 if that check fails.
 """
@@ -42,7 +42,7 @@ HORIZONS = (1, 3, 7)
 N_BLOCKS = 8
 CRISIS_START = pd.Timestamp("2020-02-01")
 CRISIS_END = pd.Timestamp("2021-06-30")
-TARGET_MAIN = {1: 0.9931, 3: 0.9933, 7: 0.9916}   # Table 3, H2
+TARGET_MAIN = {1: 0.9950, 3: 0.9956, 7: 0.9944}   # Table 3, H2 (IHSG regime, as registered)
 
 
 # ----------------------------------------------------------------- helpers
